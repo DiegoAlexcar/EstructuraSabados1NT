@@ -1,2 +1,2 @@
 # EstructuraSabados1NT 🐍
-Sigamos prácticando 
+Sigamos prácticando.
